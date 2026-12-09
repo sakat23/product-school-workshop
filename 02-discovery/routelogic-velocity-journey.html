@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A four-stage future-state journey for Diego, a delivery driver using RouteLogic Velocity.">
+  <title>RouteLogic Velocity — Diego’s Future-State Journey</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172f2a;
+      --muted: #52665f;
+      --accent: #17684d;
+      --accent-soft: #eaf4ed;
+      --border: #dce5df;
+      --canvas: #f2f5f2;
+      --surface: #ffffff;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .journey-map {
+      width: min(1280px, calc(100% - 48px));
+      margin: 28px auto;
+      padding: 36px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      box-shadow: 0 12px 40px rgb(23 47 42 / 5%);
+    }
+    .masthead, .brand, .section-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand { justify-content: flex-start; gap: 12px; font-weight: 700; }
+    .brand-name { font-size: 17px; letter-spacing: -0.5px; }
+    .initiative {
+      padding-left: 12px;
+      border-left: 1px solid var(--border);
+      color: var(--accent);
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+    .concept {
+      padding: 5px 11px;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      color: var(--muted);
+      font-size: 11px;
+      white-space: nowrap;
+    }
+    h1 { margin: 20px 0 8px; font-size: clamp(30px, 4vw, 46px); line-height: 1.12; letter-spacing: -1.6px; }
+    .intro { margin: 0; color: var(--muted); font-size: 16px; }
+    .persona {
+      display: grid;
+      grid-template-columns: 0.8fr 1.6fr 1.3fr;
+      gap: 22px;
+      margin: 24px 0;
+      padding: 18px 20px;
+      background: #f7faf7;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .persona div { min-width: 0; }
+    .label, dt {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+    }
+    .persona p { margin: 0; font-size: 14px; }
+    .persona strong { display: block; font-size: 18px; }
+    h2 { margin: 0; font-size: 18px; letter-spacing: -0.35px; }
+    .reading-key { margin: 0; color: var(--muted); font-size: 12px; }
+    .timeline {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin: 18px 0 24px;
+      padding: 0;
+      list-style: none;
+    }
+    .timeline::before {
+      position: absolute;
+      top: 19px;
+      right: 20px;
+      left: 20px;
+      height: 2px;
+      background: var(--border);
+      content: "";
+    }
+    .stage { position: relative; display: flex; flex-direction: column; min-width: 0; }
+    .step-index {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      margin-bottom: 12px;
+      border: 5px solid var(--surface);
+      border-radius: 50%;
+      background: var(--accent);
+      color: white;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .stage-panel {
+      flex: 1;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--accent);
+      border-radius: 12px;
+    }
+    .stage h3 { min-height: 48px; margin: 0 0 15px; font-size: 19px; line-height: 1.25; letter-spacing: -0.4px; }
+    dl { display: grid; gap: 14px; margin: 0; }
+    dl > div + div { padding-top: 13px; border-top: 1px solid #edf1ed; }
+    dt { margin: 0 0 5px; }
+    dd { margin: 0; font-size: 14px; line-height: 1.5; }
+    .benefit { color: var(--accent); font-weight: 600; }
+    .arrow { color: var(--muted); }
+    .advantages { padding: 20px; background: var(--accent-soft); border-radius: 12px; }
+    .advantages h2 { font-size: 17px; }
+    .advantage-list {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .advantage-list strong { display: block; margin-bottom: 5px; font-size: 14px; }
+    .advantage-list p { margin: 0; font-size: 13px; }
+    footer { display: flex; justify-content: space-between; gap: 18px; margin-top: 18px; color: var(--muted); font-size: 11px; }
+    footer p { margin: 0; }
+
+    @media (max-width: 1050px) and (min-width: 701px) {
+      .timeline { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+      .timeline::before { display: none; }
+      .stage h3 { min-height: auto; }
+      .persona { grid-template-columns: 1fr 2fr; }
+      .persona .principle { grid-column: 1 / -1; }
+    }
+    @media (max-width: 700px) {
+      .journey-map { width: calc(100% - 24px); margin: 12px auto; padding: 22px 18px; border-radius: 16px; }
+      .masthead, .section-heading { align-items: flex-start; flex-direction: column; gap: 10px; }
+      h1 { letter-spacing: -1px; }
+      .intro { font-size: 15px; }
+      .persona { grid-template-columns: 1fr; gap: 15px; padding: 16px; }
+      .timeline { grid-template-columns: 1fr; gap: 18px; }
+      .timeline::before { top: 0; bottom: 0; left: 19px; width: 2px; height: auto; }
+      .stage { padding-left: 48px; }
+      .step-index { position: absolute; top: 0; left: 0; }
+      .stage h3 { min-height: auto; font-size: 18px; }
+      .stage-panel { padding: 16px; }
+      .advantage-list { grid-template-columns: 1fr; gap: 15px; }
+      footer { flex-direction: column; gap: 6px; }
+    }
+    @page { size: A4 landscape; margin: 10mm; }
+    @media print {
+      body { background: white; font-size: 11px; }
+      .journey-map { width: 100%; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+      .masthead, .section-heading { flex-direction: row; align-items: center; }
+      h1 { margin: 8px 0 4px; font-size: 28px; }
+      .intro { font-size: 12px; }
+      .persona { grid-template-columns: 0.8fr 1.6fr 1.3fr; gap: 16px; margin: 12px 0; padding: 10px 12px; }
+      .persona p { font-size: 11px; }
+      .persona strong { font-size: 15px; }
+      .persona .principle { grid-column: auto; }
+      h2 { font-size: 15px; }
+      .timeline { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 8px 0 12px; }
+      .timeline::before { display: block; top: 15px; right: 20px; bottom: auto; left: 16px; width: auto; height: 2px; }
+      .stage { padding-left: 0; break-inside: avoid; }
+      .step-index { position: relative; top: auto; left: auto; width: 32px; height: 32px; margin-bottom: 6px; }
+      .stage-panel { padding: 10px; }
+      .stage h3 { min-height: 34px; margin-bottom: 8px; font-size: 15px; }
+      .label, dt { font-size: 9px; }
+      dl { gap: 8px; }
+      dl > div + div { padding-top: 7px; }
+      dd { font-size: 11px; }
+      .advantages { padding: 10px; break-inside: avoid; }
+      .advantages h2 { font-size: 14px; }
+      .advantage-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 8px; }
+      .advantage-list strong { font-size: 11px; }
+      .advantage-list p { font-size: 10px; }
+      footer { flex-direction: row; margin-top: 8px; font-size: 9px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="journey-map">
+    <header>
+      <div class="masthead">
+        <div class="brand"><span class="brand-name">RouteLogic</span><span class="initiative">Velocity</span></div>
+        <span class="concept">Future-state journey · Concept</span>
+      </div>
+      <h1>From doorstep to done.</h1>
+      <p class="intro">Enterprise power without frontline friction. Less navigation. More time to keep deliveries moving.</p>
+    </header>
+
+    <section class="persona" aria-label="Persona, goal and design principle">
+      <div><span class="label">The persona</span><strong>Diego</strong><p>Delivery driver · 3 years’ experience</p></div>
+      <div><span class="label">His goal</span><p>Complete and record each delivery quickly so he can keep his route moving.</p></div>
+      <div class="principle"><span class="label">The design principle</span><p>Essential work first. Advanced capabilities available, without cluttering everyday tasks.</p></div>
+    </section>
+
+    <section aria-labelledby="journey-title">
+      <div class="section-heading">
+        <h2 id="journey-title">Diego’s four-stage delivery journey</h2>
+        <p class="reading-key">Action <span aria-hidden="true">→</span> Benefit</p>
+      </div>
+      <ol class="timeline">
+        <li class="stage">
+          <span class="step-index" aria-hidden="true">1</span>
+          <article class="stage-panel" aria-labelledby="stage-1">
+            <h3 id="stage-1">Find the active stop</h3>
+            <dl>
+              <div><dt>User action</dt><dd>Open the current stop <span class="arrow">→</span> <span class="benefit">Access essential controls immediately.</span></dd></div>
+              <div><dt>Internal state</dt><dd>Recognize the next step <span class="arrow">→</span> <span class="benefit">Feel focused and confident.</span></dd></div>
+              <div><dt>Pain point addressed</dt><dd>Hide irrelevant features <span class="arrow">→</span> <span class="benefit">Eliminate menu hunting.</span></dd></div>
+            </dl>
+          </article>
+        </li>
+        <li class="stage">
+          <span class="step-index" aria-hidden="true">2</span>
+          <article class="stage-panel" aria-labelledby="stage-2">
+            <h3 id="stage-2">Complete the delivery</h3>
+            <dl>
+              <div><dt>User action</dt><dd>Capture required proof in one view <span class="arrow">→</span> <span class="benefit">Avoid switching screens.</span></dd></div>
+              <div><dt>Internal state</dt><dd>Keep attention on the handover <span class="arrow">→</span> <span class="benefit">Feel in control.</span></dd></div>
+              <div><dt>Pain point addressed</dt><dd>Group essential steps <span class="arrow">→</span> <span class="benefit">Reduce one-handed interaction.</span></dd></div>
+            </dl>
+          </article>
+        </li>
+        <li class="stage">
+          <span class="step-index" aria-hidden="true">3</span>
+          <article class="stage-panel" aria-labelledby="stage-3">
+            <h3 id="stage-3">Record completion</h3>
+            <dl>
+              <div><dt>User action</dt><dd>Tap Mark Delivered once <span class="arrow">→</span> <span class="benefit">Record completion without navigating away.</span></dd></div>
+              <div><dt>Internal state</dt><dd>Finish the task immediately <span class="arrow">→</span> <span class="benefit">Feel relief, not frustration.</span></dd></div>
+              <div><dt>Pain point addressed</dt><dd>Remove redundant navigation <span class="arrow">→</span> <span class="benefit">Make texting unnecessary.</span></dd></div>
+            </dl>
+          </article>
+        </li>
+        <li class="stage">
+          <span class="step-index" aria-hidden="true">4</span>
+          <article class="stage-panel" aria-labelledby="stage-4">
+            <h3 id="stage-4">Continue with confidence</h3>
+            <dl>
+              <div><dt>User action</dt><dd>Check saved or synced status <span class="arrow">→</span> <span class="benefit">Know what has been recorded.</span></dd></div>
+              <div><dt>Internal state</dt><dd>Understand completion status <span class="arrow">→</span> <span class="benefit">Feel confident moving on.</span></dd></div>
+              <div><dt>Pain point addressed</dt><dd>Show pending sync explicitly <span class="arrow">→</span> <span class="benefit">Avoid assuming dispatch received confirmation.</span></dd></div>
+            </dl>
+          </article>
+        </li>
+      </ol>
+    </section>
+
+    <section class="advantages" aria-labelledby="advantages-title">
+      <h2 id="advantages-title">Three advantages over texting the dispatcher</h2>
+      <ul class="advantage-list">
+        <li><strong>Less coordination</strong><p>Record completion directly → Remove the dispatcher’s manual reconciliation handoff.</p></li>
+        <li><strong>Connected information</strong><p>Capture delivery status in RouteLogic → Avoid fragmented message threads.</p></li>
+        <li><strong>Visible progress</strong><p>See saved, pending or synced status → Reduce uncertainty and duplicate reporting.</p></li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Research foundation: UXR-01 · BUG-2055</p>
+      <p>Proposed experience, not measured outcomes. Required proof-of-delivery checks remain in place.</p>
+    </footer>
+  </main>
+</body>
+</html>
