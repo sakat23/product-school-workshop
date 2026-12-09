@@ -1,33 +1,29 @@
 # Hypothesis & Success Metrics (Module 3)
 
-> **Module 3 · ★ Deliverable 3.** Repo file `03-analytics/hypothesis-and-metrics.md`, part of your submission.
-> Do the lab in the **Module 3 · Lab Guide** (linked from the Module 3 deck), then click **Copy as Markdown** and paste over this file, or click **Download .md** and upload the file here. Commit it either way.
-> It feeds the **Problem, Value & Hypothesis** slide of your Module 6 final deck.
-> Based on [qual + quant evidence], I believe that [solving X] for [persona] will result in [outcome], as measured by a [X%] change in [success metric]. I will protect [guardrail metric] and make a go/no-go decision after [decision window].
-
 ## Pre-work · Hypothesis check
-- **Role: who you are solving for (from Module 2):** _(not filled in)_
-- **Goal: what this user is ultimately trying to achieve:** _(not filled in)_
-- **Friction / moment of misery: the specific pain blocking their goal:** _(not filled in)_
-- **Current workaround: the external tool or manual process they rely on (Module 2):** _(not filled in)_
-- **Problem hook: your one-sentence framing of the business crisis (Module 1):** _(not filled in)_
-- **Value proposition: the outcome your initiative promised to deliver (Module 1):** _(not filled in)_
+- **Role , who you are solving for (from M2):** Delivery Driver - Diego
+- **Goal , what this user is ultimately trying to achieve:** Complete and record each delivery quickly so he can keep his route moving.
+- **Friction / moment of misery , the specific pain blocking their goal:** Standing at a customer’s doorstep in the rain, holding a package in one hand, Diego must navigate three screens just to mark a stop delivered—so he texts his dispatcher instead. Evidence: UXR-01, BUG-2055.
+- **Current workaround , the external tool or manual process they rely on (M2):** Text message
+- **Problem Hook , your one-sentence framing of the business crisis (M1):** We must prevent the loss of key customers by removing the complexity that slows everyday fleet coordination and drives frontline users to alternative tools.
+- **Value Proposition , the outcome your initiative promised to deliver (M1):** Velocity RouteLogic needs to deliver enterprise power without frontline friction. RouteLogic needs to simplify time critical fleet coordination, so that frontline teams can act faster and spend less effort. Declining frontline usage and the key customer trialing a competitor solution is a threat to the business.
 
 ## Read your data snapshots
-- **Funnel data: does it confirm your Module 2 friction point?:** _(not filled in)_
-- **Retention patterns: do they match the workaround your persona used?:** _(not filled in)_
-- **LTV gap and content mix: do they confirm the moment of misery your persona described?:** _(not filled in)_
-- **Tool adoption: does low adoption confirm your persona is burdened by tools they do not use?:** _(not filled in)_
-- **Workflow data: does it match the manual process you documented in Module 2?:** _(not filled in)_
-- **CSAT heatmap: which cell maps most directly to your persona's friction?:** _(not filled in)_
+- **Does the funnel data confirm your M2 friction point, or does it tell a different story? Note where the numbers align with the qualitative pain you found and where they diverge.:** _(not filled in)_
+- **Do the retention patterns align with the workaround your M2 persona used to find content? Note what the Mo. 0→1 drop suggests about the onboarding experience your persona described as frustrating.:** _(not filled in)_
+- **Does the LTV gap and the content mix (61% trending for Wanderers) confirm the moment of misery your persona described? Note which segment your persona is in and whether the data confirms their pain.:** _(not filled in)_
+- **Does the low adoption confirm your persona is burdened by tools they don’t use? Note whether the low scheduling adoption (42%) for coordinators matches your M2 moment of misery.:** The data for Mark Delivered , Start route etc is not present in this data. So I cannot say there is low adoption based on this data.
+- **Does the workflow data match the manual process or hack you documented in M2? Note whether the specific drop-offs or time gaps explain why your persona avoids the digital tool.:** Yes, the dispatchers are spending a lot of time in doing compliance checks.
+- **Look at the CSAT heatmap. Which specific cell most directly maps to your persona’s friction? Note how the NPS trend justifies the urgency of your M1 Problem Hook.:** Scheduling, Compliance, and Reporting for drivers and coordinators
 
 ## Step 3 · Craft your hypothesis
-- **Qualitative evidence (Module 2): the specific friction for your persona:** _(not filled in)_
-- **Quantitative evidence (Module 3): the metric or data point that confirms the pain, with the number:** _(not filled in)_
-- **Persona: role, goal and the friction you confirmed:** _(not filled in)_
-- **Problem you are solving: one sentence on the friction this initiative removes:** _(not filled in)_
-- **Strategic outcome: the behavior change you expect, and how it maps to retention, revenue or churn:** _(not filled in)_
-- **Primary success metric: the leading indicator that tells you the gap is closing:** _(not filled in)_
-- **Guardrail metric: the metric that must not drop:** _(not filled in)_
-- **Decision window: how much time or data before you scale, pivot or kill:** _(not filled in)_
-- **Your full hypothesis sentence: name the metric, the persona and the outcome:** _(not filled in)_
+- **Qualitative evidence (from M2) , quote the specific friction / moment of misery for your persona:** The delivery is physically delivered, but the drivers are texting the dispatchers
+- **Quantitative evidence (from M3) , name the metric or data point that confirms the pain; cite the number:** average daily time lost to manual workarounds is 31 minutes and the CSAT score for drivers and dispatchers in scheduling and reporting
+- **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** Role, who are you solving for? (the specific user segment or profile): Delivery Driver 
+Goal, what is this user ultimately trying to achieve?: Complete and record each delivery quickly so he can keep his route moving.
+- **Problem you are solving , one sentence describing the specific friction this initiative removes:** Velocity removes the excessive effort of logging compliance checks, so coordinators can complete daily dispatch administration, faster without compromising required controls.
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** _(not filled in)_
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** _(not filled in)_
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** _(not filled in)_
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** _(not filled in)_
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** _(not filled in)_
