@@ -22,8 +22,11 @@
 - **Persona , role, goal, and the friction you confirmed in the reconciliation steps:** Role, who are you solving for? (the specific user segment or profile): Delivery Driver 
 Goal, what is this user ultimately trying to achieve?: Complete and record each delivery quickly so he can keep his route moving.
 - **Problem you are solving , one sentence describing the specific friction this initiative removes:** Velocity removes the excessive effort of logging compliance checks, so coordinators can complete daily dispatch administration, faster without compromising required controls.
-- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** _(not filled in)_
-- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** _(not filled in)_
-- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** _(not filled in)_
-- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** _(not filled in)_
-- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** _(not filled in)_
+- **Strategic outcome , what behaviour change do you expect, and how does it map to retention / revenue / churn?:** Expected behaviour change: Coordinators complete compliance checks and continue through shift handoff in RouteLogic, rather
+ than dropping out of the digital workflow.
+
+A faster, less burdensome experience should strengthen daily adoption and reduce complexity-driven churn, improving enterprise renewal rates and protecting recurring revenue.
+- **Primary success metric (initiative signal) , the leading indicator that tells you the gap is closing:** Time to log compliance
+- **Guardrail metric (product signal) , the metric that must NOT drop; it protects your existing base:** Manager CSAT for reporting not dropping from the baseline
+- **Decision window , how much time or data before you scale, pivot, or kill? minimum threshold to proceed?:** 8 weeks
+- **Draft your full hypothesis sentence , one to three sentences; quote the metric, name the persona, name the outcome:** Based on interviews describing how frontline staff struggle to find essential features, compliance logging averaging 14.6 minutes, and coordinator Compliance CSAT of 2.2/5, I believe that simplifying required compliance logging for fleet coordinators will result in faster completion of daily compliance work, as measured by a 30% reduction in average compliance-logging completion time. I will protect Manager Reporting CSAT, ensuring no material decline from its 4.5/5 baseline, and will make a go/no-go decision after 8 weeks
